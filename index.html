@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lights Out - Final Project</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Required funky font -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <h1>Lights Out</h1>
+
+    <div class="game-wrapper">
+        <div id="board"></div>
+        <button id="resetBtn">New Game</button>
+    </div>
+
+    <!-- REQUIRED FOOTER -->
+    <footer>
+        <p>Last updated: 
+            <span id="lastModified"></span>
+        </p>
+    </footer>
+
+    <script>
+        var x = document.lastModified;
+        document.getElementById('lastModified').textContent = x;
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
